@@ -7,7 +7,6 @@
 *Silesian University of Technology, Poland*
 
 [![ORCID](https://img.shields.io/badge/ORCID-0009--0005--8999--5036-A6CE39?style=for-the-badge&logo=orcid&logoColor=white)](https://orcid.org/0009-0005-8999-5036)
-[![Research Profile]([https://img.shields.io/badge/Research-Academic_Profile-805AD5?style=for-the-badge)](https://research.polsl.pl/pl/persons/julia-merta/](https://omega.polsl.pl/info/author/PSLb7a58a9a4ecc4a8398e5124e259f24bb))
 [![Email](https://img.shields.io/badge/Email-Contact_Me-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:julia.merta@polsl.pl)
 
 </div>
